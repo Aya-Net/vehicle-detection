@@ -1,0 +1,4 @@
+.vscode
+.venv
+yolov8n.pt
+test*

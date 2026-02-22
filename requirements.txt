@@ -1,0 +1,12 @@
+# 车辆检测 + 嵌入 + 视频搜索（全 OpenVINO：vehicle-detection + vehicle-reid）
+opencv-python>=4.8.0    # 视频/图像读写
+numpy==1.26.4           # 数值计算
+pygame>=2.0.0           # 标定点工具 calibrate_points.py
+
+# 车辆Embedding / 检测
+openvino==2023.0.0      # vehicle-reid + vehicle-detection
+openvino-dev==2023.0.0
+
+# 备选 PyTorch 嵌入
+torch>=2.0.0
+torchvision>=0.15.0
